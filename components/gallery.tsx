@@ -37,7 +37,7 @@ export default function Gallery() {
             </span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Explore our collection of memorable events and moments.
+            Explore our collection of memorable events and moments
           </p>
         </div>
 
